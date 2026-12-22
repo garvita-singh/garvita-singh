@@ -1,87 +1,66 @@
-# Hi, I'm Garvita Singh! 👋
+# Garvita Singh
 
 ### Aspiring AI Engineer | Generative AI | Python | LLM Applications
 
-I'm an MCA graduate in AI & Data Science with an interest in building intelligent applications using Artificial Intelligence and Large Language Models.
+MCA student specializing in Artificial Intelligence and Data Science, interested in building practical AI applications using Large Language Models and modern AI technologies.
 
-Currently exploring Generative AI, Retrieval-Augmented Generation (RAG), LLM-powered applications, and AI system development. I enjoy learning new technologies and turning concepts into practical projects.
+Currently exploring LLM engineering, Retrieval-Augmented Generation (RAG), AI agents and backend development.
 
----
+### About Me
 
-### 👩‍💻 About Me
+- 🎓 MCA – AI & Data Science, Apeejay Stya University.
+- 🤖 Interested in Generative AI, LLMs and AI Engineering.
+- 💻 Working with Python, FastAPI and REST APIs.
+- 🧠 Exploring RAG pipelines, vector databases and prompt engineering.
+- 🚀 Focused on building practical AI applications and expanding technical knowledge.
 
-- 🎓 MCA in AI & Data Science from Apeejay Stya University.
-- 🤖 Interested in Artificial Intelligence, Generative AI and LLM Engineering.
-- 🧠 Exploring RAG pipelines, LLM Agents and Prompt Engineering.
-- 🐍 Working with Python and REST APIs.
-- 🔍 Professional experience in SEO, data analysis and performance reporting.
-- 🚀 Focused on building practical AI projects and continuously improving my technical skills.
+### Technical Skills
 
----
+**Languages:** Python, SQL
 
-### 🛠️ Technical Skills
+**AI & Generative AI:** LLMs, RAG, Prompt Engineering, AI Agents, Tool Calling, Embeddings, Vector Search
 
-**Programming & Databases**
-- Python
-- MySQL
+**Frameworks & Libraries:** FastAPI, ChromaDB, Pydantic, LangChain, LlamaIndex
 
-**AI & Generative AI**
-- Generative AI
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Prompt Engineering
-- LLM Agents (ReAct)
-- Tool Calling
-- Embedding Models
-- Vector Search
+**APIs:** Gemini API, Anthropic Claude API
 
-**Frameworks & Libraries**
-- FastAPI
-- ChromaDB
-- LangChain
-- LlamaIndex
-- Pydantic
+**Tools:** Git, GitHub, VS Code, MySQL, Excel
 
-**APIs & Tools**
-- Gemini API
-- Anthropic Claude API
-- Git & GitHub
-- VS Code
-- Excel
+### Featured Project
 
----
+**RAG-Powered Document Q&A API**
 
-### 🚀 Featured Projects
+An AI-powered application that allows users to upload documents and ask questions, generating answers grounded in the uploaded content.
 
-**1. RAG-Powered Document Q&A API**
+- Developed a RAG pipeline with configurable document chunking.
+- Used ChromaDB for embedding storage and semantic search.
+- Built asynchronous REST APIs using FastAPI.
+- Integrated Gemini API for answer generation.
+- Implemented prompt guardrails to reduce hallucinations.
 
-An AI-powered document question-answering application that allows users to upload documents and ask questions using natural language.
+**Technologies:** Python · FastAPI · ChromaDB · Gemini API · Pydantic
 
-**Technologies:** Python, FastAPI, ChromaDB, Gemini API, Pydantic
+### Experience
 
-Key Features:
-- Document ingestion and configurable text chunking.
-- Semantic search using vector embeddings.
-- Context-based answer generation.
-- Asynchronous REST API endpoints.
-- Prompt guardrails to reduce hallucinations.
+**SEO Executive | SEmOnks Pvt. Ltd.**
 
----
+- Website performance analysis and reporting.
+- Keyword research and competitor analysis.
+- Traffic monitoring and performance optimization.
+- Data-driven reporting and insights.
 
-### 📚 Certifications
+### Certifications
 
 - Data Science & AI – PyNet Labs
 - Machine Learning – Internshala
 - Data Analytics – ICS Group
 - RPA – ICT Academy & Honeywell
 
----
+### Connect With Me
 
-### 🤝 Connect With Me
-
-- **LinkedIn:** [Garvita Singh](https://linkedin.com/in/garvita-singh-it)
-- **Email:** garvita.xingh@gmail.com
+- LinkedIn: [Garvita Singh](https://linkedin.com/in/garvita-singh-it)
+- Email: garvita.xingh@gmail.com
 
 ---
 
-⭐ *Always learning, building and exploring the possibilities of AI!* 
+*Always learning. Always building.*
